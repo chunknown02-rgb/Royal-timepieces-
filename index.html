@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Timepieces</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins, sans-serif;
+background:#fff;
+color:#111;
+}
+
+:root{
+--gold:#c8a96b;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(10px);
+box-shadow:0 2px 15px rgba(0,0,0,0.05);
+z-index:1000;
+}
+
+.logo{
+font-family:"Playfair Display",serif;
+font-size:28px;
+font-weight:700;
+}
+
+.logo span{
+color:var(--gold);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#111;
+font-weight:500;
+}
+
+nav a:hover{
+color:var(--gold);
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(rgba(255,255,255,0.6),rgba(255,255,255,0.6)),
+url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=1600');
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:70px;
+font-family:"Playfair Display",serif;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+font-size:18px;
+line-height:1.8;
+margin-top:10px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:var(--gold);
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+/* SECTION */
+section{
+padding:100px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:45px;
+font-family:"Playfair Display",serif;
+margin-bottom:60px;
+}
+
+/* PRODUCTS */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#fff;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+background:#f5f5f5;
+}
+
+.card-content{
+padding:20px;
+}
+
+.price{
+color:var(--gold);
+font-size:22px;
+font-weight:700;
+margin:10px 0;
+}
+
+.buy{
+display:inline-block;
+padding:12px 25px;
+background:#111;
+color:#fff;
+text-decoration:none;
+border-radius:30px;
+}
+
+/* STORY */
+.story{
+background:#faf8f4;
+text-align:center;
+}
+
+.story p{
+max-width:800px;
+margin:auto;
+line-height:2;
+font-size:18px;
+}
+
+/* CONTACT */
+.contact{
+background:#111;
+color:white;
+text-align:center;
+}
+
+.contact h2{
+font-size:40px;
+font-family:"Playfair Display",serif;
+margin-bottom:10px;
+}
+
+.contact a{
+display:inline-block;
+margin-top:20px;
+padding:15px 35px;
+background:var(--gold);
+color:white;
+text-decoration:none;
+border-radius:40px;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:25px;
+border-top:1px solid #eee;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.hero h1{font-size:40px;}
+nav ul{display:none;}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">Royal <span>Timepieces</span></div>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#collection">Collection</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<div>
+<h1>Luxury Watches For Modern Gentlemen</h1>
+<p>Premium luxury watches at affordable price. Style, elegance and precision in every piece.</p>
+<a href="#collection" class="btn">Explore Collection</a>
+</div>
+</div>
+
+<!-- PRODUCTS -->
+<section id="collection">
+<h2 class="section-title">Featured Watches</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="watch1.jpg" alt="Watch">
+<div class="card-content">
+<h3>Royal Gold Elite</h3>
+<div class="price">Rs. 10,000</div>
+<a class="buy" href="https://wa.me/923075675862?text=I want Royal Gold Elite Watch">Order on WhatsApp</a>
+</div>
+</div>
+
+<div class="card">
+<img src="watch2.jpg" alt="Watch">
+<div class="card-content">
+<h3>Diamond Chronograph</h3>
+<div class="price">Rs. 10,000</div>
+<a class="buy" href="https://wa.me/923075675862?text=I want Diamond Chronograph Watch">Order on WhatsApp</a>
+</div>
+</div>
+
+<div class="card">
+<img src="watch3.jpg" alt="Watch">
+<div class="card-content">
+<h3>Prestige Platinum</h3>
+<div class="price">Rs. 10,000</div>
+<a class="buy" href="https://wa.me/923075675862?text=I want Prestige Platinum Watch">Order on WhatsApp</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- STORY -->
+<section class="story">
+<h2 class="section-title">Our Heritage</h2>
+<p>
+Royal Timepieces represents elegance, precision, and luxury.
+Each watch is designed to give you a premium lifestyle experience.
+</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<h2>Order Your Watch Today</h2>
+<p>Click below to contact us on WhatsApp</p>
+<a href="https://wa.me/923075675862">WhatsApp Now</a>
+</section>
+
+<footer>
+© 2026 Royal Timepieces. All Rights Reserved.
+</footer>
+
+</body>
+</html>
